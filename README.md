@@ -65,7 +65,7 @@ Each share can be accessed through a UNC path using the server name and share na
 
 Example:
 
-`\\DC01\HR`
+\\DC01\HR
 
 This keeps the department folders organized and allows users to access them from a Windows client over the network.
 
